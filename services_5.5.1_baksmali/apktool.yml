@@ -1,0 +1,7 @@
+version: 2.12.1
+apkFileName: services_5.5.1_orig.jar
+sdkInfo:
+  minSdkVersion: 29
+doNotCompress:
+- dex
+- META-INF/MANIFEST.MF

@@ -1,0 +1,41 @@
+.class public abstract Landroid/car/cluster/renderer/NavigationRenderer;
+.super Ljava/lang/Object;
+.source "NavigationRenderer.java"
+
+
+# annotations
+.annotation runtime Landroid/annotation/SystemApi;
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 31
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract getNavigationProperties()Landroid/car/navigation/CarNavigationInstrumentCluster;
+.end method
+
+.method public onEvent(ILandroid/os/Bundle;)V
+    .locals 0
+    .param p1, "eventType"    # I
+    .param p2, "bundle"    # Landroid/os/Bundle;
+
+    .line 43
+    return-void
+.end method
+
+.method public onNavigationStateChanged(Landroid/os/Bundle;)V
+    .locals 0
+    .param p1, "bundle"    # Landroid/os/Bundle;
+
+    .line 54
+    return-void
+.end method

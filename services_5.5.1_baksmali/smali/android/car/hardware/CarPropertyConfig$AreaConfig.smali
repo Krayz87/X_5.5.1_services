@@ -1,0 +1,290 @@
+.class public Landroid/car/hardware/CarPropertyConfig$AreaConfig;
+.super Ljava/lang/Object;
+.source "CarPropertyConfig.java"
+
+# interfaces
+.implements Landroid/os/Parcelable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroid/car/hardware/CarPropertyConfig;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "AreaConfig"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Landroid/os/Parcelable;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Landroid/car/hardware/CarPropertyConfig$AreaConfig<",
+            "Ljava/lang/Object;",
+            ">;>;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field private final mMaxValue:Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TT;"
+        }
+    .end annotation
+.end field
+
+.field private final mMinValue:Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TT;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 435
+    const-class v0, Ljava/lang/Object;
+
+    .line 436
+    invoke-static {v0}, Landroid/car/hardware/CarPropertyConfig$AreaConfig;->getCreator(Ljava/lang/Class;)Landroid/os/Parcelable$Creator;
+
+    move-result-object v0
+
+    sput-object v0, Landroid/car/hardware/CarPropertyConfig$AreaConfig;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 435
+    return-void
+.end method
+
+.method private constructor <init>(Landroid/os/Parcel;)V
+    .locals 1
+    .param p1, "in"    # Landroid/os/Parcel;
+
+    .line 453
+    .local p0, "this":Landroid/car/hardware/CarPropertyConfig$AreaConfig;, "Landroid/car/hardware/CarPropertyConfig$AreaConfig<TT;>;"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 454
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->readValue(Ljava/lang/ClassLoader;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    iput-object v0, p0, Landroid/car/hardware/CarPropertyConfig$AreaConfig;->mMinValue:Ljava/lang/Object;
+
+    .line 455
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->readValue(Ljava/lang/ClassLoader;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    iput-object v0, p0, Landroid/car/hardware/CarPropertyConfig$AreaConfig;->mMaxValue:Ljava/lang/Object;
+
+    .line 456
+    return-void
+.end method
+
+.method synthetic constructor <init>(Landroid/os/Parcel;Landroid/car/hardware/CarPropertyConfig$1;)V
+    .locals 0
+    .param p1, "x0"    # Landroid/os/Parcel;
+    .param p2, "x1"    # Landroid/car/hardware/CarPropertyConfig$1;
+
+    .line 426
+    .local p0, "this":Landroid/car/hardware/CarPropertyConfig$AreaConfig;, "Landroid/car/hardware/CarPropertyConfig$AreaConfig<TT;>;"
+    invoke-direct {p0, p1}, Landroid/car/hardware/CarPropertyConfig$AreaConfig;-><init>(Landroid/os/Parcel;)V
+
+    return-void
+.end method
+
+.method private constructor <init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;TT;)V"
+        }
+    .end annotation
+
+    .line 430
+    .local p0, "this":Landroid/car/hardware/CarPropertyConfig$AreaConfig;, "Landroid/car/hardware/CarPropertyConfig$AreaConfig<TT;>;"
+    .local p1, "minValue":Ljava/lang/Object;, "TT;"
+    .local p2, "maxValue":Ljava/lang/Object;, "TT;"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 431
+    iput-object p1, p0, Landroid/car/hardware/CarPropertyConfig$AreaConfig;->mMinValue:Ljava/lang/Object;
+
+    .line 432
+    iput-object p2, p0, Landroid/car/hardware/CarPropertyConfig$AreaConfig;->mMaxValue:Ljava/lang/Object;
+
+    .line 433
+    return-void
+.end method
+
+.method synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;Landroid/car/hardware/CarPropertyConfig$1;)V
+    .locals 0
+    .param p1, "x0"    # Ljava/lang/Object;
+    .param p2, "x1"    # Ljava/lang/Object;
+    .param p3, "x2"    # Landroid/car/hardware/CarPropertyConfig$1;
+
+    .line 426
+    .local p0, "this":Landroid/car/hardware/CarPropertyConfig$AreaConfig;, "Landroid/car/hardware/CarPropertyConfig$AreaConfig<TT;>;"
+    invoke-direct {p0, p1, p2}, Landroid/car/hardware/CarPropertyConfig$AreaConfig;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method private static getCreator(Ljava/lang/Class;)Landroid/os/Parcelable$Creator;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<E:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Ljava/lang/Class<",
+            "TE;>;)",
+            "Landroid/os/Parcelable$Creator<",
+            "Landroid/car/hardware/CarPropertyConfig$AreaConfig<",
+            "TE;>;>;"
+        }
+    .end annotation
+
+    .line 439
+    .local p0, "clazz":Ljava/lang/Class;, "Ljava/lang/Class<TE;>;"
+    new-instance v0, Landroid/car/hardware/CarPropertyConfig$AreaConfig$1;
+
+    invoke-direct {v0, p0}, Landroid/car/hardware/CarPropertyConfig$AreaConfig$1;-><init>(Ljava/lang/Class;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public describeContents()I
+    .locals 1
+
+    .line 468
+    .local p0, "this":Landroid/car/hardware/CarPropertyConfig$AreaConfig;, "Landroid/car/hardware/CarPropertyConfig$AreaConfig<TT;>;"
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public getMaxValue()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
+
+    .line 463
+    .local p0, "this":Landroid/car/hardware/CarPropertyConfig$AreaConfig;, "Landroid/car/hardware/CarPropertyConfig$AreaConfig<TT;>;"
+    iget-object v0, p0, Landroid/car/hardware/CarPropertyConfig$AreaConfig;->mMaxValue:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public getMinValue()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
+
+    .line 459
+    .local p0, "this":Landroid/car/hardware/CarPropertyConfig$AreaConfig;, "Landroid/car/hardware/CarPropertyConfig$AreaConfig<TT;>;"
+    iget-object v0, p0, Landroid/car/hardware/CarPropertyConfig$AreaConfig;->mMinValue:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 2
+
+    .line 479
+    .local p0, "this":Landroid/car/hardware/CarPropertyConfig$AreaConfig;, "Landroid/car/hardware/CarPropertyConfig$AreaConfig<TT;>;"
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "CarAreaConfig{mMinValue="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Landroid/car/hardware/CarPropertyConfig$AreaConfig;->mMinValue:Ljava/lang/Object;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mMaxValue="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Landroid/car/hardware/CarPropertyConfig$AreaConfig;->mMaxValue:Ljava/lang/Object;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x7d
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public writeToParcel(Landroid/os/Parcel;I)V
+    .locals 1
+    .param p1, "dest"    # Landroid/os/Parcel;
+    .param p2, "flags"    # I
+
+    .line 473
+    .local p0, "this":Landroid/car/hardware/CarPropertyConfig$AreaConfig;, "Landroid/car/hardware/CarPropertyConfig$AreaConfig<TT;>;"
+    iget-object v0, p0, Landroid/car/hardware/CarPropertyConfig$AreaConfig;->mMinValue:Ljava/lang/Object;
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeValue(Ljava/lang/Object;)V
+
+    .line 474
+    iget-object v0, p0, Landroid/car/hardware/CarPropertyConfig$AreaConfig;->mMaxValue:Ljava/lang/Object;
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeValue(Ljava/lang/Object;)V
+
+    .line 475
+    return-void
+.end method
