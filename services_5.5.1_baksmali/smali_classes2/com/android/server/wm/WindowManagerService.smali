@@ -103,7 +103,8 @@
 
 .field private static final WM_USE_BLAST_ADAPTER_FLAG:Ljava/lang/String; = "wm_use_blast_adapter"
 
-.field private static final ZEEKR_AUTOMAP_PACKAGENAME:Ljava/lang/String; = "com.zeekr.automap"
+# PATCHED: Changed from "com.zeekr.automap" to "ru.yandex.yandexmaps"
+.field private static final ZEEKR_AUTOMAP_PACKAGENAME:Ljava/lang/String; = "ru.yandex.yandexmaps"
 
 .field static sEnableTripleBuffering:Z
 
@@ -8248,7 +8249,8 @@
     .line 1788
     .end local v2    # "protoLogParam0":Ljava/lang/String;
     :cond_0
-    const-string v2, "com.zeekr.automap"
+    # PATCHED: Replace "com.zeekr.automap" with "ru.yandex.yandexmaps"
+    const-string v2, "ru.yandex.yandexmaps"
 
     invoke-virtual {v2, p6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -8261,7 +8263,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "Special handling for com.zeekr.automap: "
+    const-string v3, "Special handling for ru.yandex.yandexmaps: "
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -9382,7 +9384,9 @@
     .line 1419
     if-lez v12, :cond_4
 
-    if-eq v3, v7, :cond_4
+    # PATCHED: Allow any UID for displayId > 0
+    # if-eq v3, v7, :cond_4
+    goto :cond_4
 
     .line 1420
     :try_start_1
@@ -9440,9 +9444,10 @@
     :try_start_3
     iget v0, v15, Lcom/android/server/wm/Session;->mPid:I
 
-    invoke-interface {v7, v0}, Lcom/zeekrlife/dimwindow/api/DimWindowSession;->checkPermission(I)Z
-
-    move-result v0
+    # PATCHED: Always allow DimWindowSession permission
+    # invoke-interface {v7, v0}, Lcom/zeekrlife/dimwindow/api/DimWindowSession;->checkPermission(I)Z
+    # move-result v0
+    const/4 v0, 0x1
 
     if-nez v0, :cond_2
 
